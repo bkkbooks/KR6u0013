@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6u0013/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 如來在金棺囑累清淨莊嚴敬福經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2877.xml
+    old_id: T85n2877
+hash: sha256:b2f1dbe6977e34965fd179774f2d73b8955de9bc8e43d0599e6deaac50f6c90e

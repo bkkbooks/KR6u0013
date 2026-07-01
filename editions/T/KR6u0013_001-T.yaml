@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR6u0013/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 如是我聞一時佛在拘尸那城娑羅雙樹間說涅槃訖竟垂入金棺欲焚其身偏坐金棺楯上雙目出淚放光動地無量大菩薩眾天龍八部等悉皆生疑爾時須菩提白佛言世尊今欲普為大眾仰請決疑不審聽不佛言任汝所請須菩提白佛言世尊如來恒說涅槃常樂永無生死何由今坐金棺楯上涕淚交流令眾疑也
+  hash: sha256:b9f502cb63c7373582b66d0626f9534915f578c23cfdc7b802d39432ecece948
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '如來在金棺囑累清淨莊嚴敬
+
+      福經新西方胡國中來出皇涅槃中', id: KR6u0013_T_001-juan-start, juan_n: '001', jhead: '如來在金棺囑累清淨莊嚴敬
+
+      福經新西方胡國中來出皇涅槃中'}
+metadata:
+  title: 如來在金棺囑累清淨莊嚴敬福經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2877.xml
+    old_id: T85n2877
+hash: sha256:09ab38ccef1d5744baec76abdc598aee02f1930dab9f5df00a292aae220f4b19

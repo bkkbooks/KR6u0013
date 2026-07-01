@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6u0013/T/v1
+canonical_location: https://kanripo.org/bkk/KR6u0013/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 如來在金棺囑累清淨莊嚴敬福經
+  identifiers:
+    krp: KR6u0013
+    cbeta: T85n2877
+    cbeta_old_id: T85n2877
+    authorityid: CA0002660
+    json_key: T2877
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2877.xml
+    old_id: T85n2877
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6u0013_000-T.yaml, hash: 'sha256:b2f1dbe6977e34965fd179774f2d73b8955de9bc8e43d0599e6deaac50f6c90e'}
+  - {seq: 1, filename: KR6u0013_001-T.yaml, hash: 'sha256:09ab38ccef1d5744baec76abdc598aee02f1930dab9f5df00a292aae220f4b19'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6u0013_000-T.markers.yaml, hash: 'sha256:05b579e83282b778c835ae2bc64ca89a825c84995f8df42553819c45526318ba'}
+  - {seq: 1, role: markers, filename: assets/KR6u0013_001-T.markers.yaml, hash: 'sha256:9e1ca9acc716eb3577fd4e25dd89206c8f1b0f35782a1979f5a4ee3998a11dc1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6u0013_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 125
+  label: '如來在金棺囑累清淨莊嚴敬
+
+    福經新西方胡國中來出皇涅槃中'
+  type: juan
+  level: 1
+hash: sha256:7968de539c393f468412c4a9d67deda7760e4bc2fae2dfafddd8bd816971e263
