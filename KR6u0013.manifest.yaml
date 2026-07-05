@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6u0013_000.yaml, hash: 'sha256:b2f1dbe6977e34965fd179774f2d73b8955de9bc8e43d0599e6deaac50f6c90e'}
-  - {seq: 1, filename: KR6u0013_001.yaml, hash: 'sha256:fae36fec92313a16cd9b814ae599f0c473b4ef8041daba8808b341207b0c7dc7'}
+  - {seq: 1, filename: KR6u0013_001.yaml, hash: 'sha256:09ab38ccef1d5744baec76abdc598aee02f1930dab9f5df00a292aae220f4b19'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0013_001.markers.yaml, hash: 'sha256:2195103889a847d04453f3782b56f8686eca376dba43cefb46c8cd6c7ec9449a'}
+  - {seq: 0, role: markers, filename: assets/KR6u0013_000.markers.yaml, hash: 'sha256:23b4302b1dd09e4fcf370c48f02a5ecad839dde6992c939842c50f053bc36d42'}
+  - {seq: 1, role: markers, filename: assets/KR6u0013_001.markers.yaml, hash: 'sha256:8ea74472f38ddd2c4e8d86541cc6d77126de643edf2f0fe5a7e9af4a47c28b5b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -33,7 +34,4 @@ table_of_contents:
     福經新西方胡國中來出皇涅槃中'
   type: juan
   level: 1
-hash: sha256:8e44179dc7e5542f2490165d89c2fc160c3570e102b7c6710ae066522c735233
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fd27cb237f2ed403f320c7d4a784e78e75939d3099bddd754705a83b9440d442
