@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 如是我聞一時佛在拘尸那城娑羅雙樹間說涅槃訖竟垂入金棺欲焚其身偏坐金棺楯上雙目出淚放光動地無量大菩薩眾天龍八部等悉皆生疑爾時須菩提白佛言世尊今欲普為大眾仰請決疑不審聽不佛言任汝所請須菩提白佛言世尊如來恒說涅槃常樂永無生死何由今坐金棺楯上涕淚交流令眾疑也
-  hash: sha256:b9f502cb63c7373582b66d0626f9534915f578c23cfdc7b802d39432ecece948
+  text: 如是我聞一時佛在拘尸那城娑羅雙樹間説涅槃訖竟垂入金棺欲焚其身偏坐金棺楯上雙目出淚放光動地無量大菩薩衆天龍八部等悉皆生疑爾時須菩提白佛言世尊今欲普為大衆仰請決疑不審聽不佛言任汝所請須菩提白佛言世尊如來恆説涅槃常樂永無生死何由今坐金棺楯上涕淚交流令衆疑也
+  hash: sha256:dc4fcec4e85847f5fafabd0f6a90da3792cacefdae453a9db8a20218117c0f32
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: '如來在金棺囑累清淨莊嚴敬
 
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T85/T85n2877.xml
     old_id: T85n2877
-hash: sha256:09ab38ccef1d5744baec76abdc598aee02f1930dab9f5df00a292aae220f4b19
+hash: sha256:ad8746bcadf860cb39c2bbd77cb3cb69da9740d16e3c77c6a6e72f919b2f25ea
